@@ -1,0 +1,4 @@
+interface:
+  display_name: "巨量云图一方数据上传"
+  short_description: "按品牌清洗和分包上传一方数据，跟进人群计算、画像生成并交付 Excel 清单"
+  default_prompt: "请用 $yuntu-audience-upload 将附件按指定分类上传到目标品牌云图账号，跟进计算和画像，交付 Excel 验收清单。"
