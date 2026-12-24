@@ -1,0 +1,27 @@
+# Keep local audience data and generated artifacts out of version control.
+work/
+outputs/
+data/
+runs/
+*.xlsx
+*.xls
+*.xlsm
+*.csv
+*.tsv
+*.txt
+!requirements.txt
+*.zip
+*.db
+*.sqlite*
+*.json
+*.log
+*.tmp
+.env
+.env.*
+*.pem
+*.key
+__pycache__/
+*.py[cod]
+.venv/
+.DS_Store
+Thumbs.db
